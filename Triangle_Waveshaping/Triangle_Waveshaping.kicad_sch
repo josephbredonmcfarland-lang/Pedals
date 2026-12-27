@@ -2270,7 +2270,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 67.31) (xy 36.83 67.31)
+			(xy 39.37 67.31) (xy 34.29 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2730,7 +2730,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 72.39) (xy 54.61 72.39)
+			(xy 34.29 72.39) (xy 54.61 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3210,7 +3210,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Audio:NRJ6HF")
-		(at 31.75 67.31 0)
+		(at 29.21 67.31 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3219,7 +3219,7 @@
 		(fields_autoplaced yes)
 		(uuid "023f5a86-6528-470c-91bb-ebd6c169c2b6")
 		(property "Reference" "J1"
-			(at 29.845 55.88 0)
+			(at 27.305 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3227,7 +3227,7 @@
 			)
 		)
 		(property "Value" "NRJ6HF"
-			(at 29.845 58.42 0)
+			(at 27.305 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3235,7 +3235,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NRJ6HF_Horizontal"
-			(at 31.75 67.31 0)
+			(at 29.21 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3244,7 +3244,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.neutrik.com/en/product/nrj6hf"
-			(at 31.75 67.31 0)
+			(at 29.21 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3253,7 +3253,7 @@
 			)
 		)
 		(property "Description" "Slim Jacks, 6.35mm (1/4in) stereo jack, switched, fully threaded nose"
-			(at 31.75 67.31 0)
+			(at 29.21 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3793,46 +3793,46 @@
 			)
 		)
 		(pin "6"
-			(uuid "50ea97c5-62cb-4c5a-9866-6806e80d338b")
+			(uuid "50ea97c5-62cb-4c5a-9866-6806e80d338c")
 		)
 		(pin "10"
-			(uuid "266b6398-1bbf-426a-8c6a-2e695eb82627")
+			(uuid "266b6398-1bbf-426a-8c6a-2e695eb82628")
 		)
 		(pin "14"
-			(uuid "eb762c43-ef76-4f6e-9770-195c1cc18b58")
+			(uuid "eb762c43-ef76-4f6e-9770-195c1cc18b59")
 		)
 		(pin "5"
-			(uuid "23a1278e-2e62-47b2-8515-c765fa3a4935")
+			(uuid "23a1278e-2e62-47b2-8515-c765fa3a4936")
 		)
 		(pin "11"
-			(uuid "4f4a83a5-eaa2-437d-ab20-873cc08ac4a9")
+			(uuid "4f4a83a5-eaa2-437d-ab20-873cc08ac4aa")
 		)
 		(pin "3"
-			(uuid "8479c63b-4413-4e86-bdce-484d8c92cc97")
+			(uuid "8479c63b-4413-4e86-bdce-484d8c92cc98")
 		)
 		(pin "9"
-			(uuid "8922414f-4d72-41a2-8cb5-bc4b60e79fe0")
+			(uuid "8922414f-4d72-41a2-8cb5-bc4b60e79fe1")
 		)
 		(pin "8"
-			(uuid "1cd7f9d4-c0df-4e0d-94db-71173caadb2d")
+			(uuid "1cd7f9d4-c0df-4e0d-94db-71173caadb2e")
 		)
 		(pin "12"
-			(uuid "19399198-74d0-457e-bbc0-d67b2a6a55e2")
+			(uuid "19399198-74d0-457e-bbc0-d67b2a6a55e3")
 		)
 		(pin "2"
-			(uuid "6df41779-2a6e-4be5-90be-b1c736cc7941")
+			(uuid "6df41779-2a6e-4be5-90be-b1c736cc7942")
 		)
 		(pin "1"
-			(uuid "7f443c12-1ddc-4004-94c9-6595045b0654")
+			(uuid "7f443c12-1ddc-4004-94c9-6595045b0655")
 		)
 		(pin "7"
-			(uuid "da9e2af4-0dad-4f02-9eee-2aa3de797164")
+			(uuid "da9e2af4-0dad-4f02-9eee-2aa3de797165")
 		)
 		(pin "13"
-			(uuid "1cd36831-d0e4-48f0-ad82-2b250853d69e")
+			(uuid "1cd36831-d0e4-48f0-ad82-2b250853d69f")
 		)
 		(pin "4"
-			(uuid "c0144ed0-4dc1-42be-b343-6fa500e2be16")
+			(uuid "c0144ed0-4dc1-42be-b343-6fa500e2be17")
 		)
 		(instances
 			(project ""
@@ -4255,46 +4255,46 @@
 			)
 		)
 		(pin "6"
-			(uuid "50ea97c5-62cb-4c5a-9866-6806e80d338b")
+			(uuid "50ea97c5-62cb-4c5a-9866-6806e80d338d")
 		)
 		(pin "10"
-			(uuid "266b6398-1bbf-426a-8c6a-2e695eb82627")
+			(uuid "266b6398-1bbf-426a-8c6a-2e695eb82629")
 		)
 		(pin "14"
-			(uuid "eb762c43-ef76-4f6e-9770-195c1cc18b58")
+			(uuid "eb762c43-ef76-4f6e-9770-195c1cc18b5a")
 		)
 		(pin "5"
-			(uuid "23a1278e-2e62-47b2-8515-c765fa3a4935")
+			(uuid "23a1278e-2e62-47b2-8515-c765fa3a4937")
 		)
 		(pin "11"
-			(uuid "4f4a83a5-eaa2-437d-ab20-873cc08ac4a9")
+			(uuid "4f4a83a5-eaa2-437d-ab20-873cc08ac4ab")
 		)
 		(pin "3"
-			(uuid "8479c63b-4413-4e86-bdce-484d8c92cc97")
+			(uuid "8479c63b-4413-4e86-bdce-484d8c92cc99")
 		)
 		(pin "9"
-			(uuid "8922414f-4d72-41a2-8cb5-bc4b60e79fe0")
+			(uuid "8922414f-4d72-41a2-8cb5-bc4b60e79fe2")
 		)
 		(pin "8"
-			(uuid "1cd7f9d4-c0df-4e0d-94db-71173caadb2d")
+			(uuid "1cd7f9d4-c0df-4e0d-94db-71173caadb2f")
 		)
 		(pin "12"
-			(uuid "19399198-74d0-457e-bbc0-d67b2a6a55e2")
+			(uuid "19399198-74d0-457e-bbc0-d67b2a6a55e4")
 		)
 		(pin "2"
-			(uuid "6df41779-2a6e-4be5-90be-b1c736cc7941")
+			(uuid "6df41779-2a6e-4be5-90be-b1c736cc7943")
 		)
 		(pin "1"
-			(uuid "7f443c12-1ddc-4004-94c9-6595045b0654")
+			(uuid "7f443c12-1ddc-4004-94c9-6595045b0656")
 		)
 		(pin "7"
-			(uuid "da9e2af4-0dad-4f02-9eee-2aa3de797164")
+			(uuid "da9e2af4-0dad-4f02-9eee-2aa3de797166")
 		)
 		(pin "13"
-			(uuid "1cd36831-d0e4-48f0-ad82-2b250853d69e")
+			(uuid "1cd36831-d0e4-48f0-ad82-2b250853d6a0")
 		)
 		(pin "4"
-			(uuid "c0144ed0-4dc1-42be-b343-6fa500e2be16")
+			(uuid "c0144ed0-4dc1-42be-b343-6fa500e2be18")
 		)
 		(instances
 			(project ""
@@ -4750,46 +4750,46 @@
 			)
 		)
 		(pin "6"
-			(uuid "50ea97c5-62cb-4c5a-9866-6806e80d338b")
+			(uuid "50ea97c5-62cb-4c5a-9866-6806e80d338e")
 		)
 		(pin "10"
-			(uuid "266b6398-1bbf-426a-8c6a-2e695eb82627")
+			(uuid "266b6398-1bbf-426a-8c6a-2e695eb8262a")
 		)
 		(pin "14"
-			(uuid "eb762c43-ef76-4f6e-9770-195c1cc18b58")
+			(uuid "eb762c43-ef76-4f6e-9770-195c1cc18b5b")
 		)
 		(pin "5"
-			(uuid "23a1278e-2e62-47b2-8515-c765fa3a4935")
+			(uuid "23a1278e-2e62-47b2-8515-c765fa3a4938")
 		)
 		(pin "11"
-			(uuid "4f4a83a5-eaa2-437d-ab20-873cc08ac4a9")
+			(uuid "4f4a83a5-eaa2-437d-ab20-873cc08ac4ac")
 		)
 		(pin "3"
-			(uuid "8479c63b-4413-4e86-bdce-484d8c92cc97")
+			(uuid "8479c63b-4413-4e86-bdce-484d8c92cc9a")
 		)
 		(pin "9"
-			(uuid "8922414f-4d72-41a2-8cb5-bc4b60e79fe0")
+			(uuid "8922414f-4d72-41a2-8cb5-bc4b60e79fe3")
 		)
 		(pin "8"
-			(uuid "1cd7f9d4-c0df-4e0d-94db-71173caadb2d")
+			(uuid "1cd7f9d4-c0df-4e0d-94db-71173caadb30")
 		)
 		(pin "12"
-			(uuid "19399198-74d0-457e-bbc0-d67b2a6a55e2")
+			(uuid "19399198-74d0-457e-bbc0-d67b2a6a55e5")
 		)
 		(pin "2"
-			(uuid "6df41779-2a6e-4be5-90be-b1c736cc7941")
+			(uuid "6df41779-2a6e-4be5-90be-b1c736cc7944")
 		)
 		(pin "1"
-			(uuid "7f443c12-1ddc-4004-94c9-6595045b0654")
+			(uuid "7f443c12-1ddc-4004-94c9-6595045b0657")
 		)
 		(pin "7"
-			(uuid "da9e2af4-0dad-4f02-9eee-2aa3de797164")
+			(uuid "da9e2af4-0dad-4f02-9eee-2aa3de797167")
 		)
 		(pin "13"
-			(uuid "1cd36831-d0e4-48f0-ad82-2b250853d69e")
+			(uuid "1cd36831-d0e4-48f0-ad82-2b250853d6a1")
 		)
 		(pin "4"
-			(uuid "c0144ed0-4dc1-42be-b343-6fa500e2be16")
+			(uuid "c0144ed0-4dc1-42be-b343-6fa500e2be19")
 		)
 		(instances
 			(project ""
@@ -5264,46 +5264,46 @@
 			)
 		)
 		(pin "6"
-			(uuid "50ea97c5-62cb-4c5a-9866-6806e80d338b")
+			(uuid "50ea97c5-62cb-4c5a-9866-6806e80d338f")
 		)
 		(pin "10"
-			(uuid "266b6398-1bbf-426a-8c6a-2e695eb82627")
+			(uuid "266b6398-1bbf-426a-8c6a-2e695eb8262b")
 		)
 		(pin "14"
-			(uuid "eb762c43-ef76-4f6e-9770-195c1cc18b58")
+			(uuid "eb762c43-ef76-4f6e-9770-195c1cc18b5c")
 		)
 		(pin "5"
-			(uuid "23a1278e-2e62-47b2-8515-c765fa3a4935")
+			(uuid "23a1278e-2e62-47b2-8515-c765fa3a4939")
 		)
 		(pin "11"
-			(uuid "4f4a83a5-eaa2-437d-ab20-873cc08ac4a9")
+			(uuid "4f4a83a5-eaa2-437d-ab20-873cc08ac4ad")
 		)
 		(pin "3"
-			(uuid "8479c63b-4413-4e86-bdce-484d8c92cc97")
+			(uuid "8479c63b-4413-4e86-bdce-484d8c92cc9b")
 		)
 		(pin "9"
-			(uuid "8922414f-4d72-41a2-8cb5-bc4b60e79fe0")
+			(uuid "8922414f-4d72-41a2-8cb5-bc4b60e79fe4")
 		)
 		(pin "8"
-			(uuid "1cd7f9d4-c0df-4e0d-94db-71173caadb2d")
+			(uuid "1cd7f9d4-c0df-4e0d-94db-71173caadb31")
 		)
 		(pin "12"
-			(uuid "19399198-74d0-457e-bbc0-d67b2a6a55e2")
+			(uuid "19399198-74d0-457e-bbc0-d67b2a6a55e6")
 		)
 		(pin "2"
-			(uuid "6df41779-2a6e-4be5-90be-b1c736cc7941")
+			(uuid "6df41779-2a6e-4be5-90be-b1c736cc7945")
 		)
 		(pin "1"
-			(uuid "7f443c12-1ddc-4004-94c9-6595045b0654")
+			(uuid "7f443c12-1ddc-4004-94c9-6595045b0658")
 		)
 		(pin "7"
-			(uuid "da9e2af4-0dad-4f02-9eee-2aa3de797164")
+			(uuid "da9e2af4-0dad-4f02-9eee-2aa3de797168")
 		)
 		(pin "13"
-			(uuid "1cd36831-d0e4-48f0-ad82-2b250853d69e")
+			(uuid "1cd36831-d0e4-48f0-ad82-2b250853d6a2")
 		)
 		(pin "4"
-			(uuid "c0144ed0-4dc1-42be-b343-6fa500e2be16")
+			(uuid "c0144ed0-4dc1-42be-b343-6fa500e2be1a")
 		)
 		(instances
 			(project ""
