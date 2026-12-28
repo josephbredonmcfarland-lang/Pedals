@@ -34,4 +34,14 @@ print(f"Pin 3 range:  {Vplus.min():.2f} V to {Vplus.max():.2f} V")
 print(f"LED margin:   {V_led - Vp*np.abs(h):.2f} V")
 print(f"Jack peak to clamp: {V_led/k:.2f} V")
 
+# Adjustable Diode Clipper
 
+# Power switch LED OP-AMP supply and mid-rail
+# LED Resistor
+Idiode = 20e-3
+R7 = (Vs-2)/Idiode
+# Voltage Divider
+R8 = 100e3
+R9 = 100e3
+
+print(f"RLED = {R7:.3f} Ohms")
