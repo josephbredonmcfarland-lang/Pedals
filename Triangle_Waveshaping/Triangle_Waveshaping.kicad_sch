@@ -2316,7 +2316,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 137.16) (xy 130.81 140.97)
+			(xy 130.81 135.89) (xy 130.81 140.97)
 		)
 		(stroke
 			(width 0)
@@ -2566,7 +2566,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 129.54) (xy 130.81 118.11)
+			(xy 130.81 128.27) (xy 130.81 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2786,7 +2786,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 137.16) (xy 111.76 140.97)
+			(xy 111.76 135.89) (xy 111.76 140.97)
 		)
 		(stroke
 			(width 0)
@@ -3216,7 +3216,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 129.54) (xy 111.76 127)
+			(xy 111.76 128.27) (xy 111.76 127)
 		)
 		(stroke
 			(width 0)
@@ -3565,7 +3565,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 111.76 133.35 0)
+		(at 111.76 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3574,7 +3574,7 @@
 		(fields_autoplaced yes)
 		(uuid "22c78461-4da0-44ee-9cbc-074a1e823a6c")
 		(property "Reference" "C2"
-			(at 115.57 132.0799 0)
+			(at 115.57 130.8099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3583,7 +3583,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 115.57 134.6199 0)
+			(at 115.57 133.3499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3592,7 +3592,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 112.7252 137.16 0)
+			(at 112.7252 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3601,7 +3601,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 111.76 133.35 0)
+			(at 111.76 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3610,7 +3610,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 111.76 133.35 0)
+			(at 111.76 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4800,7 +4800,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "360"
 			(at 123.19 133.3499 0)
 			(effects
 				(font
@@ -5353,7 +5353,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 130.81 133.35 0)
+		(at 130.81 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5362,7 +5362,7 @@
 		(fields_autoplaced yes)
 		(uuid "b14529b7-7f5f-45be-89d4-8b4908167f2d")
 		(property "Reference" "C3"
-			(at 134.62 132.0799 0)
+			(at 134.62 130.8099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5371,7 +5371,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 134.62 134.6199 0)
+			(at 134.62 133.3499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5380,7 +5380,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 131.7752 137.16 0)
+			(at 131.7752 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5389,7 +5389,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 130.81 133.35 0)
+			(at 130.81 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5398,7 +5398,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 130.81 133.35 0)
+			(at 130.81 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
